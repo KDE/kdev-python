@@ -102,12 +102,12 @@ void ParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*th
         }
     }
     
+    readContents();
+
     // lock the URL so no other parse job can run on this document
     QReadLocker parselock(languageSupport()->parseLock());
     UrlParseLock urlLock(document());
 
-    readContents();
-    
     if ( !(minimumFeatures() & TopDUContext::ForceUpdate || minimumFeatures() & Rescheduled) ) {
         DUChainReadLocker lock(DUChain::lock());
         static const IndexedString langString("python");

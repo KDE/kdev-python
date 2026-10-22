@@ -84,8 +84,7 @@ CodeAst *ParseJob::ast() const
     return m_ast.data();
 }
 
-
-void ParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
+void ParseJob::runJob(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*thread*/)
 {
     if ( abortRequested() || ICore::self()->shuttingDown() ) {
         return abortJob();
@@ -105,7 +104,6 @@ void ParseJob::run(ThreadWeaver::JobPointer /*self*/, ThreadWeaver::Thread* /*th
     readContents();
 
     // lock the URL so no other parse job can run on this document
-    QReadLocker parselock(languageSupport()->parseLock());
     UrlParseLock urlLock(document());
 
     if ( !(minimumFeatures() & TopDUContext::ForceUpdate || minimumFeatures() & Rescheduled) ) {

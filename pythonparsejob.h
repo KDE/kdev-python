@@ -49,7 +49,7 @@ public:
     DataAccessRepository* dataAccessInformation() override;
 
 protected:
-    void run(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override;
+    void runJob(ThreadWeaver::JobPointer self, ThreadWeaver::Thread* thread) override;
 
 private:
     QVector<QUrl> m_cachedCustomIncludes;

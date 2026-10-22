@@ -110,9 +110,7 @@ void LanguageSupport::updateStyleChecking(KDevelop::ReferencedTopDUContext top)
 
 LanguageSupport::~LanguageSupport()
 {
-    parseLock()->lockForWrite();
-    // By locking the parse-mutexes, we make sure that parse jobs get a chance to finish in a good state
-    parseLock()->unlock();
+    joinParseJobs();
 
     delete m_highlighting;
     m_highlighting = nullptr;

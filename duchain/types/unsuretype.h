@@ -35,7 +35,7 @@ public:
     WhichType whichType() const override;
 
     AbstractType* clone() const override;
-    uint hash() const override;
+    HashValue hash() const override;
     QString toString() const override;
 
     void addType(const IndexedType& type) override;

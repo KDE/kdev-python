@@ -97,15 +97,10 @@ bool HintedType::equals(const AbstractType* rhs) const
     return true;
 }
 
-HashValue HintedType::hash() const
+uint HintedType::hash() const
 {
-    auto hash = AbstractType::hash();
-    if (type()) {
-        hash << type()->hash();
-    }
-    return hash << HashFromValues{d_func()->m_createdByContext.index(),
-                                  d_func()->m_modificationRevision.modificationTime,
-                                  d_func()->m_modificationRevision.revision};
+    return AbstractType::hash() + 1 + ( type() ? type()->hash() : 0 ) + d_func()->m_createdByContext.index()
+                                + d_func()->m_modificationRevision.modificationTime % 17 + (d_func()->m_modificationRevision.revision * 19) % 13;
 }
 
 }

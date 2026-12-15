@@ -120,11 +120,11 @@ bool IndexedContainer::equals(const AbstractType* rhs) const
     return true;
 }
 
-HashValue IndexedContainer::hash() const
+uint IndexedContainer::hash() const
 {
-    auto h = StructureType::hash();
-    for (int i = 0; i < typesCount(); i++) {
-        h << typeAt(i).hash();
+    uint h = StructureType::hash();
+    for ( uint i = 0; i < d_func()->m_valuesSize(); i++ ) {
+        h += i*d_func()->m_values()[i];
     }
     return h;
 }

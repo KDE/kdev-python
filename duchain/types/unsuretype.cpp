@@ -239,9 +239,9 @@ bool UnsureType::equals(const AbstractType* rhs) const
     return true;
 }
 
-HashValue UnsureType::hash() const
+uint UnsureType::hash() const
 {
-    return KDevelop::UnsureType::hash();
+    return KDevelop::UnsureType::hash() + 1;
 }
 
 }

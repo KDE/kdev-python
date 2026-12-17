@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: desktop files\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-16 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2014-11-27 13:41+0000\n"
 "Last-Translator: Mirza Bulbulusic <mbulbulusic@gmail.com>\n"
 "Language-Team: bs <bs@kde.org>\n"
@@ -597,7 +597,7 @@ msgstr ""
 msgid "Python Settings"
 msgstr "Konfiguriši Python interpreter za korištenje"
 
-#: pythonlanguagesupport.cpp:140
+#: pythonlanguagesupport.cpp:138
 #, fuzzy, kde-format
 #| msgid "Format source with the pep8ify formatter."
 msgid "Format source with the autopep8 formatter."

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdev-python\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-16 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-08-07 23:32+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -570,7 +570,7 @@ msgstr "Full adresse til Python-tolk (la stå tom for standard)"
 msgid "Python Settings"
 msgstr "Python-innstillingar"
 
-#: pythonlanguagesupport.cpp:140
+#: pythonlanguagesupport.cpp:138
 #, kde-format
 msgid "Format source with the autopep8 formatter."
 msgstr "Format kjelda med formateringsprogrammet «autopep8»."

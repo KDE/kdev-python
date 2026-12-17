@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevelop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-16 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2025-10-09 00:41+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -553,7 +553,7 @@ msgstr "Python 인터프리터 전체 경로, 비워 두면 기본값 사용"
 msgid "Python Settings"
 msgstr "Python 설정"
 
-#: pythonlanguagesupport.cpp:140
+#: pythonlanguagesupport.cpp:138
 #, kde-format
 msgid "Format source with the autopep8 formatter."
 msgstr "autopep8 형식 지정 도구로 형식을 지정합니다."

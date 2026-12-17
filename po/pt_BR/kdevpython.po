@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevpython\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-16 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2025-08-29 09:20-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -576,7 +576,7 @@ msgstr ""
 msgid "Python Settings"
 msgstr "Configurações do Python"
 
-#: pythonlanguagesupport.cpp:140
+#: pythonlanguagesupport.cpp:138
 #, kde-format
 msgid "Format source with the autopep8 formatter."
 msgstr "Formatar o código com o aplicativo autopep8."

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdevpython\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-16 00:42+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2017-09-16 21:11+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -560,7 +560,7 @@ msgstr "Celá cesta k Python interpreteru, nechajte prázdne pre predvolené"
 msgid "Python Settings"
 msgstr "Nastavenia Python"
 
-#: pythonlanguagesupport.cpp:140
+#: pythonlanguagesupport.cpp:138
 #, kde-format
 msgid "Format source with the autopep8 formatter."
 msgstr "Formátovať zdroj s formátovačom autopep8."

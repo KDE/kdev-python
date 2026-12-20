@@ -76,6 +76,7 @@
         "Description[uk]": "Підтримка мови програмування Python",
         "Description[zh_CN]": "Python 语言支持",
         "Description[zh_TW]": "Python 語言支援",
+        "EnabledByDefault": true,
         "Icon": "text-x-python",
         "Name": "Python Support",
         "Name[ar]": "دعم بيثون",

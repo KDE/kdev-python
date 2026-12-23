@@ -93,7 +93,7 @@
         "Description[uk]": "Цей додаток є графічною оболонкою для діагностування програм мовою Python",
         "Description[zh_CN]": "该插件为 Python 程序调试提供图形化前端。",
         "Description[zh_TW]": "此外掛程式提供用來偵錯 Python 程式的圖形前端",
-        "EnabledByDefault" : true,
+        "EnabledByDefault": true,
         "Icon": "text-x-python",
         "License": "GPL",
         "Name": "Python Debugger support",
